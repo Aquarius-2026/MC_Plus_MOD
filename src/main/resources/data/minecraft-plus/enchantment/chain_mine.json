@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.minecraft-plus.chain_mine"
+  },
+  "supported_items": "#minecraft:enchantable/mining",
+  "weight": 10,
+  "max_level": 10,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 15
+  },
+  "max_cost": {
+    "base": 60,
+    "per_level_above_first": 15
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand",
+    "offhand"
+  ]
+}

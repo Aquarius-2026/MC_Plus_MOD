@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "sticks",
+  "key": {
+    "#": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:stick",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft-plus:knock_up": 10,
+          "minecraft-plus:chain_mine": 10,
+          "minecraft-plus:enemy_explode": 10
+        }
+      }
+    }
+  }
+}

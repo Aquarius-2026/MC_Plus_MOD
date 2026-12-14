@@ -1,0 +1,18 @@
+{
+  "itemGroup.minecraft-plus": "Example Mod Tab",
+  "block.minecraft-plus.example_block": "Example Block",
+  "item.minecraft-plus.example_item": "Example Item",
+
+  "minecraft-plus.configuration.title": "Configs",
+  "minecraft-plus.configuration.section.minecraft-plus.common.toml": "Configs",
+  "minecraft-plus.configuration.section.minecraft-plus.common.toml.title": "Configs",
+  "minecraft-plus.configuration.items": "Item List",
+  "minecraft-plus.configuration.logDirtBlock": "Log Dirt Block",
+  "minecraft-plus.configuration.magicNumberIntroduction": "Magic Number Text",
+  "minecraft-plus.configuration.magicNumber": "Magic Number",
+  "enchantment.minecraft-plus.knock_up": "Knock Up",
+  "enchantment.minecraft-plus.chain_mine": "Chain Mine",
+  "enchantment.minecraft-plus.enemy_explode": "Enemy Explode",
+  "item.minecraft-plus.infinite_backpack": "Infinite Backpack",
+  "itemGroup.minecraft-plus": "Items"
+}

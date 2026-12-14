@@ -1,0 +1,18 @@
+{
+  "itemGroup.minecraft-plus": "Example Mod Tab",
+  "block.minecraft-plus.example_block": "Example Block",
+  "item.minecraft-plus.example_item": "Example Item",
+
+  "minecraft-plus.configuration.title": "設定",
+  "minecraft-plus.configuration.section.minecraft-plus.common.toml": "設定",
+  "minecraft-plus.configuration.section.minecraft-plus.common.toml.title": "設定",
+  "minecraft-plus.configuration.items": "アイテムリスト",
+  "minecraft-plus.configuration.logDirtBlock": "Log Dirt Block",
+  "minecraft-plus.configuration.magicNumberIntroduction": "Magic Number Text",
+  "minecraft-plus.configuration.magicNumber": "Magic Number",
+  "enchantment.minecraft-plus.knock_up": "吹き飛ばし",
+  "enchantment.minecraft-plus.chain_mine": "作業効率強化",
+  "enchantment.minecraft-plus.enemy_explode": "敵自爆",
+  "item.minecraft-plus.infinite_backpack": "無限バックパック",
+  "itemGroup.minecraft-plus": "アイテム一覧"
+}

@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.minecraft-plus.knock_up"
+  },
+  "supported_items": "#minecraft:enchantable/weapon",
+  "weight": 10,
+  "max_level": 10,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 100,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand",
+    "offhand"
+  ]
+}
